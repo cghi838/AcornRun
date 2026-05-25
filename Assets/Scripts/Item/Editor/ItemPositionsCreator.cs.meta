@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: afbd285a724ed99449936945f42ad852
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_ViewDataDictionary: {instanceID: 0}
+  - itemPositions: {fileID: 11400000, guid: 7715db9f25f4c0649b04e157dc3b8e04, type: 2}
+  - gameController: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

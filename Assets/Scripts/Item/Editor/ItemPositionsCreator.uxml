@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:Button text="Generate Positions" display-tooltip-when-elided="true" name="generatePositions" style="width: auto;" />
+    <ui:Button text="Update GameContoller&apos;s Acorn Positions" display-tooltip-when-elided="true" name="updateAcornPositions" style="width: auto; left: auto; top: 0;" />
+    <ui:Button text="Update GameContoller&apos;s Carrot Positions" display-tooltip-when-elided="true" name="updateCarrotPositions" />
+    <ui:Label text="Label" display-tooltip-when-elided="true" name="itemPositionsLabel" style="height: 221px;" />
+</ui:UXML>

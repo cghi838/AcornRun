@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: bdae2515fa5b53c468b2129091553610
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_ViewDataDictionary: {instanceID: 0}
+  - slime01Prefab: {fileID: 6678056731830223936, guid: f20b26592655c954580ffd305a552efb, type: 3}
+  - slime02Prefab: {fileID: 6396808446068001020, guid: 5712ffd36e0788a42901424c11c965e8, type: 3}
+  - slime03Prefab: {fileID: 6814054091345940466, guid: 02f0677883d31024ba6d35c140c22c84, type: 3}
+  - slime03LeafPrefab: {fileID: 3068251281740594566, guid: b8ac6c0537fc1784a9acf56330587f1b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
